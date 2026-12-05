@@ -1,0 +1,263 @@
+/* ==========================================================================
+   GAMING HUB — RESPONSIVE BREAKPOINTS (Desktop, Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .nav-link {
+    padding: 8px 7px;
+    font-size: 0.85rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .top-contact-tagline {
+    display: none;
+  }
+
+  .nav-hamburger {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    position: fixed;
+    top: 111px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--bg-void);
+    border-top: 1px solid var(--line);
+    padding: 20px 24px 40px;
+    overflow-y: auto;
+    display: none;
+    z-index: 90;
+  }
+
+  .primary-nav.is-mobile-open {
+    display: block;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .nav-item {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-link-row {
+    justify-content: space-between;
+  }
+
+  .nav-link {
+    padding: 13px 0;
+    font-size: 1rem;
+    width: 100%;
+  }
+
+  .nav-cta {
+    margin: 12px 0;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .dropdown-toggle {
+    padding: 12px;
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+    border: none;
+    border-left: 2px solid var(--purple);
+    background-color: var(--bg-deep);
+    margin-bottom: 10px;
+    padding: 4px 0;
+  }
+
+  .has-dropdown:hover > .dropdown-menu {
+    display: none;
+  }
+
+  .has-dropdown.is-open > .dropdown-menu {
+    display: block;
+  }
+
+  .hero-layout,
+  .page-banner-grid,
+  .about-editorial-grid,
+  .featured-bento,
+  .editorial-dispatch-grid,
+  .faq-split,
+  .contact-split,
+  .toc-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-sticky-intro,
+  .toc-sidebar {
+    position: static;
+  }
+
+  .hero-rail {
+    border-left: none;
+    border-top: 1px solid var(--line-strong);
+    padding-left: 0;
+    padding-top: 18px;
+  }
+
+  .community-overlap-row {
+    grid-template-columns: 1fr;
+  }
+
+  .community-monolith,
+  .community-overlap-row.is-reversed .community-monolith {
+    margin: -28px 16px 0;
+    order: 2;
+  }
+
+  .community-overlap-row.is-reversed .community-photo {
+    order: 1;
+  }
+
+  .dossier-grid,
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .gh-container {
+    padding-inline: 18px;
+  }
+
+  .section-block {
+    padding-block: 60px;
+  }
+
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-slider-section {
+    min-height: 540px;
+    height: auto;
+  }
+
+  .hero-overlay {
+    padding-block: 42px;
+  }
+
+  .featured-horizontal-item {
+    grid-template-columns: 1fr;
+  }
+
+  .category-row {
+    grid-template-columns: 44px 1fr;
+    gap: 10px 16px;
+  }
+
+  .category-desc,
+  .category-action {
+    grid-column: 1 / -1;
+  }
+
+  .dossier-grid,
+  .catalog-grid,
+  .form-grid-two,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-benefits-inline {
+    grid-template-columns: 1fr;
+  }
+
+  .map-placeholder-box {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form-panel {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 520px) {
+  .top-contact-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-block: 8px;
+  }
+
+  .primary-nav {
+    top: 138px;
+  }
+
+  .about-overlap-note {
+    margin: -24px 12px 0;
+    padding: 16px;
+  }
+
+  .floating-controls {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .left-floating-dock {
+    left: 12px;
+    bottom: 14px;
+    gap: 8px;
+  }
+
+  .left-float-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .left-float-btn svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .left-float-btn::after {
+    display: none;
+  }
+
+  .gh-chatbot-window {
+    left: 58px;
+    right: 12px;
+    bottom: 14px;
+    width: auto;
+    max-height: 72vh;
+  }
+
+  .gh-toast {
+    left: 58px;
+    right: 12px;
+    bottom: 14px;
+    max-width: none;
+  }
+
+  .float-contact .float-label {
+    display: none;
+  }
+
+  .float-contact {
+    width: 44px;
+    padding: 0;
+  }
+
+  .popup-dialog {
+    padding: 22px 18px;
+  }
+}
